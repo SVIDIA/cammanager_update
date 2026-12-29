@@ -1,8 +1,8 @@
 {
   "Name": "CamManager",
-  "Version": "1.26.12.104",
-  "URL": "https://github.com/SVIDIA/cammanager_update/releases/download/v1.26.12.104/cammanager-setup-1.26.12.104.msi",
+  "Version": "1.26.12.105",
+  "URL": "https://github.com/SVIDIA/cammanager_update/releases/download/v1.26.12.105/cammanager-setup-1.26.12.105.msi",
   "INFO_URL": "https://github.com/SVIDIA/cammanager_update#readme",
-  "SHA256": "1c5e390d33b4ef42fc8e0bff45a8903879f723ca74a5e288a724314ca81d1dda",
+  "SHA256": "04a5e5f799196dd0f3d16ae2ae3b9dff8be58b764b10e2ca09e7e97057702a43",
   "Size": 278716416
 }
