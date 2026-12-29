@@ -1,5 +1,17 @@
 # SVIDIA CamManager update channel
 
+## SVIDIA Camera Manager 1.26.12.104
+*Dec 29, 2026*
+
+- new secure login for VCore8 (V8) NVRs: the whole connection is encrypted, and Camera Manager checks that it is talking to the right NVR
+- NVRs with version 8.0.2733 or later accept only the new login, so you need this version to connect to them
+- every user chooses a new password once for each of these NVRs, with a code from the NVR's administrator: Camera Manager asks for it when you connect, or right-click the NVR, choose *Edit NVR* and press *New password with a code...*
+- administrators make the codes on the *Enrollment* page of the NVR's web configuration, or with *New Code* on the *NVR Users* page in Camera Manager; each code is for one user, works once and is valid for 7 days
+- the *NVR Info* page and the NVR's tooltip show whether a connection is secure
+- if a different NVR ever answers at the address of a secure one, Camera Manager sends it nothing and asks you first
+- fixed: the login to a legacy NVR could break off in rare cases
+- legacy NVRs work as before; once a day, connecting to one can take about 3 seconds longer
+
 ## SVIDIA Camera Manager 1.26.7.101
 *Oct 3, 2026*
 
