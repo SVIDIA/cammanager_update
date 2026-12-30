@@ -1,5 +1,10 @@
 # SVIDIA CamManager update channel
 
+## SVIDIA Camera Manager 1.26.12.105
+*Dec 30, 2026*
+
+- several VCore8 (V8) NVRs can share one public name (*name*.svidia.net), each with its own port: at the first secure connection, Camera Manager now looks up the NVR by its name and port, so another NVR with the same name no longer causes a warning about a wrong NVR
+
 ## SVIDIA Camera Manager 1.26.12.104
 *Dec 29, 2026*
 
